@@ -1,6 +1,6 @@
 # NAND
-## REG NUM :
-## STUDENT NAME :
+## REG NUM : 212226370004
+## STUDENT NAME : SANTHOSH P
 ## EXPERIMENT 1 a - DESIGN AND VERIFY THE NAND GATE USING TRANSIENT AND OP ANALYSIS 
 
 ## Aim:
@@ -67,6 +67,7 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes, the transient automatically will be popped up along file. 
 
 ## WAVEFORM:
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/356e036d-d3f5-428e-8ce0-5b5c7423798b" />
 
 ## RESULT :
 CMOS NAND gate designed and verified using transient and OP analysis.
